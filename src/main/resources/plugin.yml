@@ -1,0 +1,19 @@
+name: AscensionRefresh
+version: '1.0.0'
+main: dev.ascension.refresh.RefreshPlugin
+api-version: '26.3'
+description: Refreshes plugin jars from a private GitHub repository.
+commands:
+  refresh:
+    description: Stage jars from GitHub, then stop, update and restart the server.
+    usage: /<command> [server_file_path github_file_path | cancel]
+    permission: ascensionrefresh.use
+  refreshtree:
+    description: Show the GitHub and server plugin file trees (click a path to copy it).
+    usage: /<command> [github|server|both] [all]
+    aliases: [reftree]
+    permission: ascensionrefresh.use
+permissions:
+  ascensionrefresh.use:
+    description: Allows use of /refresh and /refreshtree
+    default: op
